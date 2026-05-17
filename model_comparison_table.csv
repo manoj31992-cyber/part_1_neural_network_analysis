@@ -1,0 +1,6 @@
+Config,Train Acc,Val Acc,Test Acc,Test Loss,Epochs Run
+"Baseline | [64,32] lr=0.001 batch=32",0.9914,0.9937,0.985,0.0579,18
+"Deeper | [128,64,32] lr=0.001 batch=32",1.0,0.9937,0.985,0.0603,15
+"High LR | [64,32] lr=0.01 batch=32",0.9961,0.9937,0.985,0.0722,10
+"Large Batch | [64,32] lr=0.001 batch=128",0.982,0.9937,0.89,0.5211,10
+"Tanh | [64,32] lr=0.001 batch=32 tanh",0.9828,0.9937,0.9325,0.4687,10
